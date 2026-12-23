@@ -792,3 +792,9 @@ rm -f ~/.local/share/locale/zh_CN/LC_MESSAGES/plasma_applet_org.chathuranga.glob
 ---
 
 *本手册由实际排障过程整理，所有改动均在本机验证生效。标注"未安装/未执行"的项为调研结论或按需选项。*
+
+---
+
+## 许可
+
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，源码可用协议）。
